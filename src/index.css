@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pink-primary: #FF85A1;
+  --color-pink-light: #FFC2D1;
+  --color-pink-dark: #FB6F92;
+  --color-pink-bg: #FFE5EC;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-pink-bg text-gray-800 font-sans;
+  }
+
+  /* Hide scrollbar for all elements */
+  * {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+
+  *::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-white/20;
+}
+
+.pink-gradient {
+  @apply bg-gradient-to-br from-pink-primary to-pink-dark;
+}
+
